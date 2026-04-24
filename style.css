@@ -1,0 +1,43 @@
+
+.container {
+    max-width: 500px;
+    margin: 0 auto;
+    background-color: white;
+    padding: 20px;
+    border-radius: 10px;
+}
+body{
+    font-family: Arial, sans-serif;
+    margin: 0px;
+    padding: 20px;
+    background-color: rgb(228, 15, 15);
+}
+h1 {
+    text-align: center;
+    margin-top: 0;
+    padding-top: 0;
+    color: rgb(201, 11, 11);
+}
+
+li {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 5px 0;
+    background-color: #12c21ba4;
+    padding: 8px;
+    border-radius: 5px;
+    
+}
+ul{
+    list-style-type: none;
+    padding: 0;
+}
+button
+{
+    background-color: rgb(201, 11, 11);
+    color: white;
+    border: none;
+    padding: 5px 10px;
+    cursor: pointer;
+}
